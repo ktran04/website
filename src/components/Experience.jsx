@@ -23,7 +23,7 @@ const Experience = () => (
         </div>
         <div className="bg-neutral-900/60 border border-neutral-800 rounded-2xl p-5">
           <header className="flex items-center justify-between gap-3">
-            <h3 className="font-semibold">Security Engineer - Equifax</h3>
+            <h3 className="font-semibold">Security Automation Engineer - Equifax</h3>
             <span className="text-xs text-neutral-400">Alpharetta, GA</span>
           </header>
           <ul className="mt-3 list-disc pl-5 text-neutral-300">
@@ -35,7 +35,7 @@ const Experience = () => (
       {/* Item */}
       <article className="grid md:grid-cols-[200px_1fr] gap-4">
         <div className="opacity-80 flex flex-col items-start gap-2">
-          <span>Feb 2026 — Present</span>
+          <span>Feb 2026 — Feb 2027</span>
           <LogoBox src="/logos/codepath.png" alt="CodePath Logo" imgClassName="w-full h-full" />
         </div>
         <div className="bg-neutral-900/60 border border-neutral-800 rounded-2xl p-5">
@@ -44,8 +44,8 @@ const Experience = () => (
             <span className="text-xs text-neutral-400">Remote</span>
           </header>
           <ul className="mt-3 list-disc pl-5 text-neutral-300">
-            <li>Mentored 50+ students on security concepts (networking, social engineering, OSINT) and tools (John, CyberChef, Metasploit).</li>
-            <li>Judged 9+ Enterprise Security Capstone projects, reviewing 18+ risk mitigation proposals and providing executive-level feedback on system hardening and threat remediation</li>
+            <li>Mentored 150+ students on security concepts (networking, social engineering, OSINT) and tools (John, Cyberchef, Metasploit)</li>
+            <li>Judged 30+ enterprise security capstone projects, providing executive-level feedback on system hardening and threat remediation</li>
           </ul>
         </div>
       </article>

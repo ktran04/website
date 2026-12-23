@@ -13,7 +13,7 @@ const Hero = () => (
           <div className="mt-4 text-neutral-300 text-lg md:text-xl">
             <ul className="grid py-4 gap-3 md:grid-cols-1">
               <li>
-                <p><b>Security Associate @ Equifax</b></p>
+                <p><b>Security Automation Engineer @ Equifax</b></p>
                 <p><b>B.S. in Computer Science (Cybersecurity & Networking) @ Georgia Tech</b></p>
               </li>
               <li>
